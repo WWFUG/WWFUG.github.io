@@ -47,7 +47,7 @@
     {% elsif post.collection == 'publications' %}
       <p>Author: <i>{{ post.author }} </i>
       {% if post.venue %}
-        <br/><i>{{ post.venue }}</i> 
+        <br/>Published in <i>{{ post.venue }}</i> 
       {% endif %}
       {% if post.status %}
         <br/> {{ post.status }} 

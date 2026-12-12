@@ -27,5 +27,5 @@ I am a third-year ECE Ph.D. candidate at Princeton University, advised by [Prof.
 
 My research interests are formal verification, automated reasoning, and electronic design automation (EDA). My current work focuses on AI-assisted formal verification and hardware security verification.
 
-See my [publications](/publications/) for more details.
+For a full list of my publications, please see my [Google Scholar profile](https://scholar.google.com/citations?user=yiWtZDkAAAAJ).
 
