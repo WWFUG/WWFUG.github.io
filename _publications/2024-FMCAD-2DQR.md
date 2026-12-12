@@ -2,11 +2,11 @@
 title: "2-DQBF Solving and Certification via Property-Directed Reachability Analysis"
 collection: publications
 permalink: /publication/2024-FMCAD-2DQR
-# excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
-author: 'Long-Hin Fung, Che Cheng, Yu-Wei Fan, Tony Tan, Jie-Hong Roland Jiang'
-#date: June, 2023
-venue: 'Proceedings of Formal Methods in Computer Aided Design, 2024'
-# link: 'https://ojs.aaai.org/index.php/AAAI/article/view/25509'
-# paperurl: '../files/AAAI23_SharpSSAT.pdf'
+publication_type: conference
+cv_order: 6
+author: "Long-Hin Fung, Che Cheng, <strong>Yu-Wei Fan</strong>, Tony Tan, Jie-Hong Roland Jiang"
+venue: "Formal Methods in Computer-Aided Design (FMCAD), 2024"
+status: "<strong>Best Paper Award</strong>"
+paperurl: "https://livrepository.liverpool.ac.uk/3186209/1/fmcad.pdf"
 ---
 <!-- This paper is about the number 1. The number 2 is left for future work. -->
