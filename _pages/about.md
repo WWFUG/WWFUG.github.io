@@ -13,9 +13,9 @@ redirect_from:
 - December 2026: Our paper [_Agentic-IC3: Enabling Semantic Proof Search in IC3 Model Checking_](https://arxiv.org/abs/2609.27162) received the **Best Paper Award Runner-Up** at the NeurIPS 2026 VeriCodeGen workshop!
 - November 2026: Our paper _Resolving Signal Correlations for Precise Hardware Information-Flow Tracking_ was accepted to DATE 2027.
 - June 2026: I passed my general exam and became a Ph.D. candidate. I also received the Pramod Subramanyan *17 Early Career Graduate Award!
-- April 2026: Our paper _Interplay of Efficient Model Checking and Secure Processor Design: A Case Study on Secure Speculation_ was accepted to S&P 2026.
-- February 2026: Our paper _Hierarchical Boundary Recovery: Overcoming Synthesis Obscurity via SAT Sweeping_ was accepted to DAC 2026.
-- December 2025: Our paper [_SecIC3: Customizing IC3 for Hardware Security Verification_](https://ieeexplore.ieee.org/document/11539567) was accepted to DATE 2026.
+- April 2026: Our paper [_Interplay of Efficient Model Checking and Secure Processor Design: A Case Study on Secure Speculation_](https://people.csail.mit.edu/mengjia/data/2026.SP.Interplay.pdf) was accepted to S&P 2026.
+- February 2026: Our paper [_Hierarchical Boundary Recovery: Overcoming Synthesis Obscurity via SAT Sweeping_](https://people.eecs.berkeley.edu/~alanmi/publications/2026/dac26_hie.pdf) was accepted to DAC 2026.
+<!-- December 2025: Our paper [_SecIC3: Customizing IC3 for Hardware Security Verification_](https://ieeexplore.ieee.org/document/11539567) was accepted to DATE 2026. -->
 <!-- July 2024: Our paper [_2-DQBF Solving and Certification via Property-Directed Reachability Analysis_](https://ieeexplore.ieee.org/document/10918488) was accepted to FMCAD 2024. -->
 <!-- December 2023: Our paper _Unifying Decision and Function Queries in Stochastic Boolean Satisfiability_ was accepted to AAAI 2024. -->
 <!-- July 2023: Our paper _WolFEx: Word-Level Function Extraction and Simplification from Gate-Level Arithmetic Circuits_ was accepted to ICCAD 2023.-->
